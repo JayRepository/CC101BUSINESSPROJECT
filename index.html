@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATCHA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <div class="logo">
+            <a href="#home" onclick="scrollToSection('home')">
+                <img src="data:image/svg+xml;utf8,
+                    <svg width='100' height='100' viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'>
+                        <rect x='40' y='70' width='120' height='80' rx='20' ry='20' fill='%23ffffff' stroke='%237AC74F' stroke-width='8'/>
+                        <rect x='48' y='78' width='104' height='35' rx='15' ry='15' fill='%23A7E57C'/>
+                        <circle cx='80' cy='120' r='6' fill='%233B6E3B'/>
+                        <circle cx='120' cy='120' r='6' fill='%233B6E3B'/>
+                        <path d='M85 135 Q100 145 115 135' stroke='%233B6E3B' stroke-width='4' fill='none' stroke-linecap='round'/>
+                        <path d='M160 100 q25 15 0 30' stroke='%237AC74F' stroke-width='8' fill='none' stroke-linecap='round'/>
+                    </svg>" 
+                    alt="MATCHA Logo">
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" onclick="scrollToSection('home')">Home</a></li>
+            <li><a href="#about" onclick="scrollToSection('about')">About</a></li>
+            <li><a href="#products" onclick="scrollToSection('products')">Products</a></li>
+            <li><a href="#contact" onclick="scrollToSection('contact')">Contact</a></li>
+        </ul>
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section fade">
+        <div class="hero-content">
+            <h1>MATCHA BOYS</h1>
+            <p>Premium matcha drinks & organic powders for modern living.</p>
+            <button class="primary-btn" onclick="scrollToSection('products')">Shop Products</button>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section fade">
+        <h2>About MATCHA</h2>
+        <p>We craft pure, minimalist matcha experiences for a mindful lifestyle.</p>
+        <div class="about-grid">
+            <div>
+                <h3>Our Mission</h3>
+                <p>To inspire calm, clarity, and balance through premium matcha.</p>
+            </div>
+            <div>
+                <h3>Our Vision</h3>
+                <p>To be a leading minimalist matcha brand with clean, aesthetic products.</p>
+            </div>
+            <div>
+                <h3>Our Team</h3>
+                <p>A passionate group of matcha lovers and designers committed to quality.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="section fade">
+        <h2>Our Products</h2>
+        <p>Explore our curated selection of clean, premium matcha treats.</p>
+        <div class="card-container">
+            <!-- Product cards -->
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/asahi_matcha_americano.jpg?v=1748617669&width=600" alt="Matcha Asahi 30g">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/asahi_powder.jpg?v=1748617669&width=600" alt="Matcha Asahi 30g Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Asahi 30g</h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱500</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/asamidori.jpg?v=1748616934&width=600" alt="Matcha Latte">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/asamidori2.jpg?v=1748617475&width=600" alt="Matcha Latte Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Asa-midori by Hiroaki Hasegawa (Asahi-Samidori) Premium++ Ceremonial Matcha 30g</h3>
+                    <div class="star-rating">★★★★☆</div>
+                    <p class="price">₱420</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/yabukita_drink.jpg?v=1746461569&width=600" alt="Matcha Smoothie">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/okumidori_vs_yabukita_180e9c2b-9eb4-408a-8cc7-605181b96cc4.jpg?v=1746461569&width=600" alt="Matcha Smoothie Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Yabukita by Nagatani</h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱450</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/hiroaki2.jpg?v=1748617166&width=360" alt="Matcha Cheesecake">
+                    <img class="img-hover" src="https://i.pinimg.com/1200x/0f/f3/76/0ff3762bb6057757fa6065b57ce183b2.jpg" alt="Matcha Cheesecake Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Hiroaki Blend (Ceremonial Grade) 30g</h3>
+                    <div class="star-rating">★★★★☆</div>
+                    <p class="price">₱520</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/DSC08921-3.jpg?v=1755342270&width=600" alt="Matcha Ice Cream">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/DSC08954.jpg?v=1755342270&width=600" alt="Matcha Ice Cream Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Okumidori by Nagatani (Premium Ceremonial Grade) 30g </h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱480</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/Premium_Ceremonial_Grade_Matcha_100g.jpg?v=1744083883&width=493" alt="Organic Matcha Powder">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/2_c0a2ef9e-b02d-4d7a-94e7-825421e5a4e2.jpg?v=1744083883&width=493" alt="Organic Matcha Powder Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Culinary & Ceremonial Matcha by Japan Matcha Ph</h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱550</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/JMPHpubs_2.png?v=1761815620&width=493" alt="Organic Matcha Powder">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/DSCF1426-2.jpg?v=1761816546&width=493" alt="Organic Matcha Powder Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Okumidori (Kagoshima, Japan)</h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱550</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/tenerai_48817429-fd4e-4238-87c6-3dcc8ba0311c.png?v=1756982082&width=493" alt="Organic Matcha Powder">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/Tenarai-1.jpg?v=1756982082&width=493" alt="Organic Matcha Powder Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Tenarai (40g) Premium Ceremonial Matcha</h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱550</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/ujitsuki_772e4aeb-f3a4-4b7f-8d3f-6927ffe9da87.png?v=1756982101&width=493" alt="Organic Matcha Powder">
+                    <img class="img-hover" src="https://www.japanmatcha.ph/cdn/shop/files/Ujitsuki-1.jpg?v=1756982101&width=493" alt="Organic Matcha Powder Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Ujitsuki (40g) Ceremonial Matcha</h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱550</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <img class="img-default" src="https://www.japanmatcha.ph/cdn/shop/files/Matcha-Gabaron_warm_extra_shot.jpg?v=1735789441&width=493" alt="Organic Matcha Powder">
+                    <img class="img-hover" src="hhttps://www.japanmatcha.ph/cdn/shop/files/Matcha-Gabaron_warm.jpg?v=1735789441&width=493" alt="Organic Matcha Powder Hover">
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                <div class="card-info">
+                    <h3 class="product-name">Matcha Gabaron by Marukyu Koyamaen</h3>
+                    <div class="star-rating">★★★★★</div>
+                    <p class="price">₱550</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section fade">
+        <h2>Contact Us</h2>
+        <p>We’d love to hear from you.</p>
+        <div class="contact-info">
+            <p><strong>Address:</strong> 123 Matcha Lane, Green City</p>
+            <p><strong>Email:</strong> contact@matcha.com</p>
+            <p><strong>Phone:</strong> 0912-345-6789</p>
+        </div>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <textarea id="message" placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button id="scrollTopBtn" title="Go to top">↑</button>
+
+    <!-- FOOTER -->
+    <footer class="section">
+        <p>© 2025 MATCHA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
