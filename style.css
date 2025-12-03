@@ -106,19 +106,131 @@ nav .nav-links li a:hover {
     color: #000000;
 }
 
+/* ======================= */
+/*     SPLIT HERO          */
+/* ======================= */
+
+.split-hero {
+    display: flex;
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+}
+
+.split-left, .split-right {
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    animation: slowZoom 20s ease-in-out infinite alternate;
+}
+
+.split-left {
+    background-image: url('images/hero2.jpg');
+}
+
+.split-right {
+    background-image: url('images/hero3.jpg');
+}
+
+/* Slow zoom animation */
+@keyframes slowZoom {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.12);
+    }
+}
+
+/* Dark overlay for readability */
+.split-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    );
+    z-index: 1;
+}
+
+/* Center Text */
+.split-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    max-width: 700px;
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.split-content p {
+    font-size: 1.3rem;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Button */
 .primary-btn {
     background: var(--green-main);
     color: white;
-    padding: 12px 28px;
-    border-radius: 40px;
+    padding: 14px 36px;
+    border-radius: 50px;
     border: none;
     cursor: pointer;
-    transition: 0.3s;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+    letter-spacing: 0.5px;
 }
 
 .primary-btn:hover {
     background: var(--green-light);
-    transform: scale(1.05);
+    transform: scale(1.07);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .split-hero {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .split-left, .split-right {
+        width: 100%;
+        height: 50vh;
+    }
+
+    .split-content {
+        width: 85%;
+        top: auto;
+        left: 50%;
+        bottom: 40px;
+        transform: translateX(-50%);
+        padding: 20px;
+    }
+
+    .split-content p {
+        font-size: 1.15rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .split-content p {
+        font-size: 1rem;
+    }
+
+    .primary-btn {
+        padding: 12px 28px;
+        font-size: 1rem;
+    }
 }
 
 /* ======================= */
